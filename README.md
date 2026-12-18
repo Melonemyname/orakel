@@ -43,5 +43,8 @@ Unter **[Releases](https://github.com/Melonemyname/orakel/releases/latest)**:
 | macOS | `.dmg` (nicht signiert: beim ersten Start Rechtsklick > Öffnen) | Hinweis in der App, Download von Hand |
 | Android | `Orakel-<version>.apk` (Installation außerhalb des Play Store erlauben) | in der App, ein Tippen auf „Aktualisieren“ |
 
-Die Apps verbinden sich standardmäßig mit dem Server des Entwicklers. In den
-Einstellungen lässt sich ein eigener Server eintragen.
+Für Online-Räume brauchen die Apps einen Orakel-Server, voreingestellt ist
+keiner: Die Adresse trägt man unter Einstellungen ein. Einen eigenen Server
+betreibt man mit dem **Server-Paket** (`Orakel-Server-<version>.zip` im Release,
+Anleitung in der `LIESMICH.txt` darin). Ohne Server geht das Spiel gegen den
+Computer.
