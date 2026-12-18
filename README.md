@@ -48,3 +48,8 @@ keiner: Die Adresse trägt man unter Einstellungen ein. Einen eigenen Server
 betreibt man mit dem **Server-Paket** (`Orakel-Server-<version>.zip` im Release,
 Anleitung in der `LIESMICH.txt` darin). Ohne Server geht das Spiel gegen den
 Computer.
+
+Mit einem eigenen Server läuft alles außer **Push auf Android** (Meldungen bei
+geschlossener App): Der geht über Googles Firebase und nur mit dem Server, zu
+dem die offizielle App gehört. Herausforderungen sieht man trotzdem, sobald
+Orakel offen ist.
